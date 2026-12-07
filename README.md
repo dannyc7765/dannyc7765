@@ -1,15 +1,16 @@
 # Daniel Chen
 
-Computer Science senior at Emory University (B.A., May 2027). I write tests that find real bugs, mostly in Python, SQL, and TypeScript.
-
-Looking for part-time roles in Atlanta now and full-time roles from May 2027: QA and test automation, data, or software engineering.
+CS senior at Emory (B.A., May 2027). I test and evaluate software, data pipelines and AI systems, mostly in Python, SQL and TypeScript. Looking for full-time roles from May 2027 in QA/test automation, data, AI evaluation or software engineering.
 
 ## Projects
 
-- [icu-mortality-subgroup-audit](https://github.com/dannyc7765/icu-mortality-subgroup-audit): A DuckDB SQL and Python pipeline on the open eICU-CRD Demo (1,213 ICU stays, 186 distinct hospital IDs) whose 89-check pytest suite caught 2,930 implausible monitor values before modelling, then compares mortality models across patient subgroups and hospitals with hospital-grouped cross-validation.
-- [transactional-api-engine](https://github.com/dannyc7765/transactional-api-engine): A FastAPI and PostgreSQL API with a 36-test pytest suite. I found two critical bugs (concurrent orders overselling inventory, and negative-price orders that increased wallet balances), proved each with a failing test before fixing it, and kept those tests as regression tests.
-- [juice-shop-automation-harness](https://github.com/dannyc7765/juice-shop-automation-harness): Playwright and TypeScript API and UI tests for OWASP Juice Shop, running in GitHub Actions with a smoke gate, sharded runs, Allure reports, and known security flaws tracked as expected-fail tests.
+- [llm-wrong-answers](https://github.com/dannyc7765/llm-wrong-answers): Measured how often a small LLM (Qwen2.5-1.5B) makes up answers to unanswerable SQuAD 2.0 questions across four setups, with a frozen config and a one-time test run. It still made up answers 72.5–100% of the time. I hand-labeled 50 failures against the AI's labels (kappa 0.64).
+- [icu-mortality-subgroup-audit](https://github.com/dannyc7765/icu-mortality-subgroup-audit): DuckDB SQL and Python pipeline on the eICU-CRD Demo with 91 pytest data-validation checks and hospital-grouped CV. Main finding: the models are near chance for patients 80+.
+- [transactional-api-engine](https://github.com/dannyc7765/transactional-api-engine): FastAPI + PostgreSQL purchase API with row locks, bearer-token auth, idempotency keys and 77 pytest tests, including a test that kills the DB connection mid-purchase.
+- [juice-shop-automation-harness](https://github.com/dannyc7765/juice-shop-automation-harness): Playwright + TypeScript UI and API tests for OWASP Juice Shop with a smoke gate, sharded CI and Allure reports.
+
+All four were built with Claude Code; each repo says how and logs my decisions.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/daniel-chen-cs)
+danny.chen@emory.edu · [LinkedIn](https://www.linkedin.com/in/daniel-chen-cs)
