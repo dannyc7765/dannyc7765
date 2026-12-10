@@ -5,7 +5,7 @@ CS senior at Emory (B.A., May 2027). I test and evaluate software, data pipeline
 ## Projects
 
 - [llm-wrong-answers](https://github.com/dannyc7765/llm-wrong-answers): Measured how often a small LLM (Qwen2.5-1.5B) makes up answers to unanswerable SQuAD 2.0 questions across four setups, with a frozen config and a one-time test run. It still made up answers 72.5–100% of the time. I hand-labeled 50 failures against the AI's labels (kappa 0.64).
-- [icu-mortality-subgroup-audit](https://github.com/dannyc7765/icu-mortality-subgroup-audit): DuckDB SQL and Python pipeline on the eICU-CRD Demo with 91 pytest data-validation checks and hospital-grouped CV. Main finding: the models are near chance for patients 80+.
+- [icu-mortality-subgroup-audit](https://github.com/dannyc7765/icu-mortality-subgroup-audit): DuckDB SQL and Python pipeline on the eICU-CRD Demo with 91 pytest data-validation checks and hospital-grouped CV, plus a 2-page Power BI dashboard. Main finding: the models are near chance for patients 80+.
 - [transactional-api-engine](https://github.com/dannyc7765/transactional-api-engine): FastAPI + PostgreSQL purchase API with row locks, bearer-token auth, idempotency keys and 77 pytest tests, including a test that kills the DB connection mid-purchase.
 - [juice-shop-automation-harness](https://github.com/dannyc7765/juice-shop-automation-harness): Playwright + TypeScript UI and API tests for OWASP Juice Shop with a smoke gate, sharded CI and Allure reports.
 
