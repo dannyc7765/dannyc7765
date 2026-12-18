@@ -14,4 +14,4 @@ All five were built with Claude Code; each repo says how and logs my decisions.
 
 ## Contact
 
-danny.chen@emory.edu · [LinkedIn](https://www.linkedin.com/in/daniel-chen-cs)
+[Portfolio](https://dannyc7765.github.io) · danny.chen@emory.edu · [LinkedIn](https://www.linkedin.com/in/daniel-chen-cs)
