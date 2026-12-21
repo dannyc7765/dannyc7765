@@ -10,8 +10,6 @@ CS senior at Emory (B.A., May 2027). I test and evaluate software, data pipeline
 - [transactional-api-engine](https://github.com/dannyc7765/transactional-api-engine): FastAPI + PostgreSQL purchase API with row locks, bearer-token auth, idempotency keys and 77 pytest tests, including a test that kills the DB connection mid-purchase.
 - [juice-shop-automation-harness](https://github.com/dannyc7765/juice-shop-automation-harness): Playwright + TypeScript UI and API tests for OWASP Juice Shop with a smoke gate, sharded CI and Allure reports.
 
-All five were built with Claude Code; each repo says how and logs my decisions.
-
 ## Contact
 
 [Portfolio](https://dannyc7765.github.io) · danny.chen@emory.edu · [LinkedIn](https://www.linkedin.com/in/daniel-chen-cs)
