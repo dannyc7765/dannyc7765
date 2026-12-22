@@ -1,6 +1,6 @@
 # Daniel Chen
 
-Software engineer and CS senior at Emory (B.A., May 2027). Looking for full-time roles from May 2027. [Portfolio](https://dannyc7765.github.io) · [LinkedIn](https://www.linkedin.com/in/daniel-chen-cs) · danny.chen@emory.edu
+CS senior at Emory (B.A., May 2027). I build software and test it hard: 850+ automated tests across seven public repos. Open to entry-level roles in software, test automation, data, applied AI, and technical support or implementation. [Portfolio](https://dannyc7765.github.io) · [LinkedIn](https://www.linkedin.com/in/daniel-chen-cs) · danny.chen@emory.edu
 
 - **[Kiln](https://github.com/dannyc7765/kiln)**: LLM inference engine from scratch in C++20. Matches Hugging Face token for token and decodes 6.2x faster at batch 8.
 - **[Reqtrail](https://github.com/dannyc7765/reqtrail)** ([live](https://dwkweogb3sy3v.cloudfront.net)): job-posting history for 200 companies, on AWS with Terraform and dbt.
